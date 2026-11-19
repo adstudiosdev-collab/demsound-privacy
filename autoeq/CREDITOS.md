@@ -1,0 +1,9 @@
+# Créditos y procedencia del ecualizador de Demsound
+
+Demsound incluye correcciones de ecualización para auriculares. En **EQ → Detalles** se muestran el autor del perfil y la fuente de la medición cuando están disponibles.
+
+- **OPRA (Open Profiles for Revealing Audio)**. Demsound adapta sus filtros paramétricos al ecualizador gráfico. OPRA publica los datos bajo CC BY-SA 4.0 y las adaptaciones de esos datos conservan esa licencia. Se mantienen las atribuciones de AutoEq, oratory1990, RTINGS y los demás colaboradores que figuran en OPRA. [Revisión de OPRA](https://github.com/opra-project/OPRA/tree/0b88ecd4e2bef7cf69fd5d50f1d06fb586c10865) · [Avisos de terceros](https://github.com/opra-project/OPRA/blob/0b88ecd4e2bef7cf69fd5d50f1d06fb586c10865/THIRD_PARTY_LICENSES.md) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- **AutoEq, por Jaakko Pasanen**. Demsound usa resultados precalculados de AutoEq y su motor para adaptar correcciones al ecualizador de la app. Se conserva el aviso MIT de AutoEq y el crédito de la fuente que aparece en cada perfil. [Revisión de AutoEq](https://github.com/jaakkopasanen/AutoEq/tree/7ae0f56d53074872b028649617a22bbb4232feb7) · [Licencia MIT](https://github.com/jaakkopasanen/AutoEq/blob/7ae0f56d53074872b028649617a22bbb4232feb7/LICENSE)
+- **COAT v2**. El catálogo también incluye correcciones a partir de mediciones COAT, con los créditos de la fuente y su licencia CC BY 4.0. [Datos y autores de COAT](https://doi.org/10.5281/zenodo.4556707) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Los perfiles atribuidos a **RTINGS y oratory1990** que se incluyen en la edición pública se obtienen como filtros de ecualización distribuidos por OPRA, incluidos sus resultados derivados de AutoEq. El paquete de tienda excluye las mediciones originales, las gráficas y los PDF de esas fuentes, así como los perfiles generados en dev a partir de sus mediciones directas.
